@@ -9,10 +9,10 @@ const PLACEHOLDER_IMAGES = {
 }
 
 // Kontak & tautan media sosial resmi Paguyuban Seni Singo Barong Tepus III
-const WHATSAPP_ADMIN_1 = "628816728133"
+const WHATSAPP_ADMIN_1 = "6282325558239"
 const WHATSAPP_ADMIN_2 = "6285228331407"
 const BOOKING_ADMINS = [
-  { label: "Admin 1 · 0881-6728-133", phone: WHATSAPP_ADMIN_1 },
+  { label: "Admin 1 · 0823-2555-8239", phone: WHATSAPP_ADMIN_1 },
   { label: "Admin 2 (Suradal) · 0852-2833-1407", phone: WHATSAPP_ADMIN_2 },
 ]
 const SOSIAL_MEDIA = {
@@ -234,12 +234,12 @@ export default function App() {
       call={{
         kicker: "Konsultasi Booking",
         title: "Mudah diajak bicara.\nJelas sejak awal.",
-        text: "Contoh percakapan dengan calon pengundang sebelum hari pentas. Untuk konsultasi jadwal, hubungi Admin 1 (0881-6728-133) atau Admin 2 · Suradal (0852-2833-1407).",
+        text: "Contoh percakapan dengan calon pengundang sebelum hari pentas. Untuk konsultasi jadwal, hubungi Admin 1 (0823-2555-8239) atau Admin 2 · Suradal (0852-2833-1407).",
         data: {
           caller: "Pak Hendra (Tuan Rumah)",
           topic: "Konsultasi Booking Hajatan",
           memory: [
-            "Admin 1: 0881-6728-133",
+            "Admin 1: 0823-2555-8239",
             "Admin 2 (Suradal): 0852-2833-1407",
             "Lokasi: Tepus III, Tepus, Gunungkidul",
           ],
